@@ -35,9 +35,10 @@ export class AppValidationPipe extends ValidationPipe {
   }
 
   override async transform(value: unknown, metadata: ArgumentMetadata) {
-    if (metadata.type === 'body' || metadata.type === 'query') {
-      trace(STAGES.pipe, `validating ${metadata.type} as ${metadata.metatype?.name ?? 'unknown'}`);
-    }
+    // Global pipes run BEFORE route pipes. Route params are left to their own pipes
+    // (PositiveIntPipe, OrderIdPipe), so they always receive the raw string from the URL.
+    if (metadata.type !== 'body' && metadata.type !== 'query') return value;
+    trace(STAGES.pipe, `validating ${metadata.type} as ${metadata.metatype?.name ?? 'unknown'}`);
     return super.transform(value, metadata);
   }
 }
