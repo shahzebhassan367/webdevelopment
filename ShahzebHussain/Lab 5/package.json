@@ -1,0 +1,16 @@
+{
+  "name": "campusflow-lab5",
+  "version": "1.0.0",
+  "description": "Lab 5 - Hands on Practice on Advanced JavaScript (CampusFlow)",
+  "type": "module",
+  "scripts": {
+    "task1": "node task1-admission/admission.js",
+    "task2": "node task2-performance/performance.js",
+    "task3": "node task3-profile-update/profileUpdate.js",
+    "task4": "node task4-user-hierarchy/users.js",
+    "task5": "node task5-transcript-modules/main.js",
+    "task6": "node task6-callbacks/registration.js",
+    "task7": "node task7-promises/registration.js",
+    "task8": "node task8-async-await/dashboard.js"
+  }
+}
