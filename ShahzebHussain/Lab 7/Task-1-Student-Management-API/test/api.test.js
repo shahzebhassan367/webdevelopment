@@ -29,7 +29,7 @@ async function call(method, path, body) {
 }
 
 const newStudent = {
-  rollNo: 'AU-24-150',
+  rollNo: '241950',
   name: 'Hassan Javed',
   email: 'hassan@students.au.edu.pk',
   program: 'BSAI',
@@ -80,7 +80,7 @@ test('rejects invalid student data with field messages', async () => {
 });
 
 test('duplicate roll number or email -> 409', async () => {
-  const sameRoll = await call('POST', '/api/students', { ...newStudent, rollNo: 'AU-24-101' });
+  const sameRoll = await call('POST', '/api/students', { ...newStudent, rollNo: '241891' });
   assert.equal(sameRoll.status, 409);
   const sameEmail = await call('POST', '/api/students', { ...newStudent, email: 'SHAHZEB@students.au.edu.pk' });
   assert.equal(sameEmail.status, 409);

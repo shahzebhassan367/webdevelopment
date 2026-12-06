@@ -10,7 +10,7 @@ import { attendanceSummary, marksSummary, withPercentage, groupBy } from '../lib
 const PROGRAMS = ['BSCS', 'BSSE', 'BSAI', 'BSDS', 'BSIT'];
 
 const studentSchema = {
-  rollNo: [required(), matches(/^AU-\d{2}-\d{3}$/, 'must look like AU-24-101')],
+  rollNo: [required(), matches(/^\d{6}$/, 'must be a 6-digit roll number like 241891')],
   name: [required(), text(3, 60)],
   email: [required(), email()],
   phone: [matches(/^03\d{9}$/, 'must be 11 digits like 03001234567')],

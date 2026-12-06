@@ -6,10 +6,10 @@ import { Collection } from './lib/collection.js';
 export const db = {};
 
 const sampleStudents = [
-  { rollNo: 'AU-24-101', name: 'Shahzeb Hussain', email: 'shahzeb@students.au.edu.pk', phone: '03001234567', program: 'BSCS', section: 'A', semester: 5 },
-  { rollNo: 'AU-24-102', name: 'Areeba Noor', email: 'areeba@students.au.edu.pk', phone: '03111234567', program: 'BSCS', section: 'A', semester: 5 },
-  { rollNo: 'AU-24-103', name: 'Daniyal Raza', email: 'daniyal@students.au.edu.pk', phone: '03211234567', program: 'BSCS', section: 'B', semester: 5 },
-  { rollNo: 'AU-24-201', name: 'Mahnoor Iqbal', email: 'mahnoor@students.au.edu.pk', phone: '03331234567', program: 'BSSE', section: 'A', semester: 3 }
+  { rollNo: '241891', name: 'Shahzeb Hussain', email: 'shahzeb@students.au.edu.pk', phone: '03001234567', program: 'BSCS', section: 'A', semester: 5 },
+  { rollNo: '241892', name: 'Areeba Noor', email: 'areeba@students.au.edu.pk', phone: '03111234567', program: 'BSCS', section: 'A', semester: 5 },
+  { rollNo: '241893', name: 'Daniyal Raza', email: 'daniyal@students.au.edu.pk', phone: '03211234567', program: 'BSCS', section: 'B', semester: 5 },
+  { rollNo: '241901', name: 'Mahnoor Iqbal', email: 'mahnoor@students.au.edu.pk', phone: '03331234567', program: 'BSSE', section: 'A', semester: 3 }
 ];
 
 const sampleTeachers = [

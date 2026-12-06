@@ -1,6 +1,6 @@
 # Lab 7: REST APIs with Node.js and Express
 
-**Shahzeb Hussain** · Full Stack Web Development
+**Shahzeb Hussain** · Roll No. 241891 · Full Stack Web Development
 
 | Folder | What it is | Storage | Port |
 |--------|------------|---------|------|
@@ -42,7 +42,7 @@ npm test       # run the automated end-to-end tests (node:test + fetch)
 
 **Business rules**
 
-- Roll number (`AU-24-101`) and email must be unique. A clash returns **409**.
+- Roll number (`241891`) and email must be unique. A clash returns **409**.
 - A teacher can only mark attendance or enter marks for courses in their `courses` list.
 - Attendance can be marked only once per student, course and date. It can't be marked for a future date.
 - Bulk attendance is all-or-nothing: one bad row and nothing is saved.

@@ -19,7 +19,7 @@ POST {{api}}/students
 Content-Type: application/json
 
 {
-  "rollNo": "AU-24-150",
+  "rollNo": "241950",
   "name": "Hassan Javed",
   "email": "hassan@students.au.edu.pk",
   "phone": "03451234567",
@@ -39,7 +39,7 @@ PUT {{api}}/students/4
 Content-Type: application/json
 
 {
-  "rollNo": "AU-24-201",
+  "rollNo": "241901",
   "name": "Mahnoor Iqbal",
   "email": "mahnoor@students.au.edu.pk",
   "program": "BSSE",
@@ -184,7 +184,7 @@ Content-Type: application/json
 POST {{api}}/students
 Content-Type: application/json
 
-{ "rollNo": "AU-24-101", "name": "Copy Cat", "email": "copy@students.au.edu.pk", "program": "BSCS", "section": "A", "semester": 5 }
+{ "rollNo": "241891", "name": "Copy Cat", "email": "copy@students.au.edu.pk", "program": "BSCS", "section": "A", "semester": 5 }
 
 ### 404
 GET {{api}}/students/999
